@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Project-Order%20Management-orange?style=for-the-badge" />
 </p>---
 
+Documentation
+[Revolutionizing Agriculture documentation by K.Suneetha.pdf](https://github.com/user-attachments/files/35623613/Revolutionizing.Agriculture.documentation.by.K.Suneetha.pdf)
+
+
 📌 Project Overview
 
 AgriEdge is a Salesforce-based Order Management System developed for an agriculture and food production company dealing with seeds, fertilizers, agricultural products, and processed food items.
@@ -275,3 +279,4 @@ Areas of Interest: Salesforce Development | Apex | Lightning Web Components | In
 AgriEdge demonstrates the practical application of Salesforce development concepts to solve real-world business challenges through structured data management, automation, security, and reporting.
 
 If you find this project useful, feel free to explore the repository.
+
