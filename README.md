@@ -1,6 +1,6 @@
 🌱 AgriEdge – Salesforce Order Management System (OMS)
 
-<p align="center">
+<p align="center"> 
   **A Salesforce-Based Order, Inventory & Shipment Management Solution**
 </p><p align="center">
   <img src="https://img.shields.io/badge/Platform-Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
